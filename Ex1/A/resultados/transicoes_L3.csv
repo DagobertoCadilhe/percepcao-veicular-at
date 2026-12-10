@@ -1,0 +1,10 @@
+step,t_s,de,para,motivo,vel_kmh,dist_frente_m
+2,0.4,SEGUIR_FAIXA,ULTRAPASSAR,"v=23.0<24 m/s, faixa 0 livre",82.8,27.1
+19,3.8,ULTRAPASSAR,SEGUIR_FAIXA,mudanca de faixa concluida,98.6,220.7
+327,65.4,SEGUIR_FAIXA,FREAR_EMERGENCIA,TTC=2.0s d=24.3m,52.5,24.3
+342,68.4,FREAR_EMERGENCIA,PARADO,TTC=7.0s d=2.8m,1.7,2.8
+396,79.2,PARADO,SEGUIR_FAIXA,risco eliminado (d=15.6m),0.0,15.6
+397,79.4,SEGUIR_FAIXA,ULTRAPASSAR,"v=1.0<24 m/s, faixa 1 livre",3.6,17.5
+414,82.8,ULTRAPASSAR,SEGUIR_FAIXA,mudanca de faixa concluida,62.8,35.1
+440,88.0,SEGUIR_FAIXA,ULTRAPASSAR,"v=23.5<24 m/s, faixa 1 livre",84.7,37.5
+457,91.4,ULTRAPASSAR,SEGUIR_FAIXA,mudanca de faixa concluida,86.9,39.1

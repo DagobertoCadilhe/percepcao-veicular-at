@@ -1,0 +1,26 @@
+{
+  "BC": {
+    "recompensa_media": 27.760814668060146,
+    "recompensa_dp": 0.7749153677405615,
+    "velocidade_media_kmh": 72.09274950470291,
+    "taxa_colisao_pct": 0.0,
+    "passos_medios": 40.0,
+    "tempo_treino_s": 0.44853900000452995
+  },
+  "PPO": {
+    "recompensa_media": 28.02970235177721,
+    "recompensa_dp": 0.9134075372613094,
+    "velocidade_media_kmh": 72.09274950470291,
+    "taxa_colisao_pct": 0.0,
+    "passos_medios": 40.0,
+    "tempo_treino_s": 18076.101913199993
+  },
+  "BC->PPO": {
+    "recompensa_media": 27.760814668060146,
+    "recompensa_dp": 0.7749153677405615,
+    "velocidade_media_kmh": 72.09274950470291,
+    "taxa_colisao_pct": 0.0,
+    "passos_medios": 40.0,
+    "tempo_treino_s": 3105.3285841999896
+  }
+}

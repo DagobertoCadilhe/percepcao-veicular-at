@@ -1,0 +1,4 @@
+episodio,steps,latencia_media_ms,latencia_p95_ms,colisao,eventos_colisao,distancia_m
+1,300,33.63,41.41,0,0,104.3
+2,300,31.66,35.97,0,0,103.9
+3,300,30.13,34.53,0,0,104.3

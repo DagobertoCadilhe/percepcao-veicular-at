@@ -1,0 +1,6 @@
+episode,steps_executed,fps_pipeline_mean,fps_closed_loop_mean,collision,collision_events_proxy,collision_rate_pct_episode,distance_m,lane_time_pct,lane_valid_pct,lane_rejected_pct,lane_time_pct_mapa,mode_steps,mean_yolo_detections_per_step,state_steps
+1,500,24.487,8.332,1,1,100.0,146.778,67.4,67.4,21.6,80.0,"{""VISAO"": 362, ""MAPA"": 138, ""MRM"": 0}",0.13,"{""SEGUIR_FAIXA"": 489, ""ULTRAPASSAR"": 11}"
+2,500,24.493,8.222,0,0,0.0,152.474,84.4,84.4,9.8,99.0,"{""VISAO"": 440, ""MAPA"": 60, ""MRM"": 0}",0.282,"{""SEGUIR_FAIXA"": 454, ""ULTRAPASSAR"": 22, ""FREAR"": 24}"
+3,500,23.927,7.508,0,0,0.0,174.935,100.0,100.0,0.0,100.0,"{""VISAO"": 500, ""MAPA"": 0, ""MRM"": 0}",0.126,"{""SEGUIR_FAIXA"": 500}"
+4,500,22.998,7.447,1,1,100.0,145.379,70.6,70.6,20.6,86.0,"{""VISAO"": 374, ""MAPA"": 84, ""MRM"": 42}",0.35,"{""SEGUIR_FAIXA"": 449, ""ULTRAPASSAR"": 9, ""FREAR"": 42}"
+5,500,24.211,7.796,0,0,0.0,164.91,84.4,84.4,12.6,97.0,"{""VISAO"": 452, ""MAPA"": 48, ""MRM"": 0}",0.092,"{""SEGUIR_FAIXA"": 500}"

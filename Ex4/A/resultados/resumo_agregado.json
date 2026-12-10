@@ -1,0 +1,9 @@
+{
+  "episodes": 5,
+  "steps_requested_per_episode": 500,
+  "fps_pipeline_mean": 24.023,
+  "collision_rate_pct": 40.0,
+  "distance_mean_m": 156.895,
+  "lane_time_mean_pct": 81.36,
+  "fps_closed_loop_mean": 7.861
+}

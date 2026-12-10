@@ -1,0 +1,18 @@
+{
+  "PPO": {
+    "recompensa_media": 28.637208775682883,
+    "recompensa_dp": 1.0616924642573593,
+    "velocidade_media_kmh": 72.11524950470292,
+    "taxa_colisao_pct": 0.0,
+    "passos_medios": 40.0,
+    "tempo_treino_s": 18076.101913199993
+  },
+  "DQN": {
+    "recompensa_media": 26.490057442533885,
+    "recompensa_dp": 7.334029273638063,
+    "velocidade_media_kmh": 73.77762441361878,
+    "taxa_colisao_pct": 15.0,
+    "passos_medios": 36.15,
+    "tempo_treino_s": 17509.577205499998
+  }
+}

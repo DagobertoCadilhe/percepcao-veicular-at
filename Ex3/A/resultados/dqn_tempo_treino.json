@@ -1,0 +1,5 @@
+{
+  "algoritmo": "DQN",
+  "timesteps": 100000,
+  "tempo_s": 17509.577205499998
+}

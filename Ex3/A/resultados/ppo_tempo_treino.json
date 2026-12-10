@@ -1,0 +1,5 @@
+{
+  "algoritmo": "PPO",
+  "timesteps": 100000,
+  "tempo_s": 18076.101913199993
+}
